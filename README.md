@@ -1,2 +1,3 @@
-# the_snake
+# the_snake-main
+змейка на питоне
 
